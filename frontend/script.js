@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8080/employees";
+const API_BASE = window.API_BASE || "http://localhost:8080/employees";
 
 const form = document.getElementById("employeeForm");
 const employeeIdInput = document.getElementById("employeeId");
