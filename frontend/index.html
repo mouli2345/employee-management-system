@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="card">
+      <header class="card-header">
+        <h1>Employee Management</h1>
+        <p>Add, update, delete, and view all employees.</p>
+      </header>
+
+      <form id="employeeForm" class="employee-form">
+        <input type="hidden" id="employeeId" />
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter employee name" />
+            <small class="error" id="nameError"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter email address" />
+            <small class="error" id="emailError"></small>
+          </div>
+          <div class="field">
+            <label for="department">Department</label>
+            <input type="text" id="department" placeholder="Enter department" />
+            <small class="error" id="departmentError"></small>
+          </div>
+          <div class="field">
+            <label for="salary">Salary</label>
+            <input type="number" id="salary" placeholder="Enter salary" min="1" />
+            <small class="error" id="salaryError"></small>
+          </div>
+        </div>
+        <div class="button-row">
+          <button type="submit" class="btn primary" id="submitBtn">Add Employee</button>
+          <button type="button" class="btn secondary" id="resetBtn">Reset</button>
+        </div>
+      </form>
+
+      <div id="alertBox" class="alert hidden"></div>
+
+      <section class="table-section">
+        <h2>View All Employees</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>Salary</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="employeeTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

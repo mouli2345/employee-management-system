@@ -1,0 +1,16 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Java / Maven
+backend/target/
+*.log
+
+# Local tooling and runtime data
+tools/
+mysql-data/
+
+# Env / secrets
+.env
